@@ -28,8 +28,12 @@
 # (or a different crop) from the 2026-07 set carry "v2-" for exactly that
 # reason; that first set is kept in ../proposal/arts/_old-2026-07.
 #
-# Every photo the artist sent is used: the first line of a work is its hero,
-# the rest are its views, in the order of the artist's folder.
+# Every photo the artist sent is used (unless they sent another in its
+# place), in the order of the artist's folder unless they said otherwise.
+# A prefix names a file, not where it hangs: a photo that moves (a hero that
+# becomes a view) keeps its name, and a cached name is never reused. Prefixes:
+# none or vN- (a first hero), viewN-, ko- (the Korean page's lettering of the
+# same picture), pageN- (a page of a document work).
 set -e
 cd "$(dirname "$0")/.."
 
@@ -78,24 +82,30 @@ upright() { # $1=photo → it, or an upright copy of it in $TMP
   echo "$out"
 }
 
-# A work that is a document (a-new-number is a PDF) hangs its first page:
-# rendered at 300 dpi, so an A4 page is ~2480px wide and fills every tier. The
-# whole PDF is served beside the work's page and linked under that plate.
-first_page() { # $1=PDF → its first page as a PNG in $TMP
-  pdftoppm -f 1 -l 1 -r 300 -png -singlefile "$1" "$TMP/page"
-  echo "$TMP/page.png"
+# A work that is a document (a-new-number is a PDF) hangs its pages, each a
+# plate of its own (the artist, 2026-11-28: the pages on the site, not the
+# PDF). "<file>.pdf#N" is page N, drawn from the vector at each tier's width,
+# in grey, and kept lossless: a sheet of small black digits turns to noise
+# under lossy WebP (350 KB at 1600) and is a few KB lossless, sharper.
+pdf_page() { # $1=PDF#N  $2=slug  $3=prefix
+  local pdf="$SRC/${1%\#*}" page="${1##*\#}"
+  for w in 480 640 960 1200 1600; do
+    local out="$OUT/$2/${3}${w}.webp"
+    if [ "$out" -nt "$pdf" ]; then continue; fi
+    pdftoppm -f "$page" -l "$page" -scale-to-x "$w" -scale-to-y -1 -gray -png -singlefile "$pdf" "$TMP/page$w"
+    cwebp -quiet -lossless -metadata none "$TMP/page$w.png" -o "$out"
+  done
+  echo "→ $2/${3}* (PDF ${page}쪽)"
 }
 
-# A photo that came with a plain white band along its edges (an edited copy,
-# not the room) loses the band and nothing else: $4 is cwebp's "x y w h" crop
-# in source pixels, measured where it is used.
-convert() { # $1=source photo  $2=slug  $3=optional filename prefix (e.g. "view2-")  $4=optional crop
+convert() { # $1=source photo, or "<file>.pdf#N"  $2=slug  $3=optional filename prefix (e.g. "view2-")
   mkdir -p "$OUT/$2"
-  local photo src_w
   case "$1" in
-    *.pdf) photo=$(first_page "$SRC/$1");;
-    *) photo=$(upright "$SRC/$1");;
+    *.pdf\#*) pdf_page "$@"; return;;
+    *.pdf) echo "$1: 어느 쪽인지 \"<file>.pdf#N\" 으로 적을 것" >&2; exit 1;;
   esac
+  local source="$SRC/$1" photo src_w
+  photo=$(upright "$source")
   src_w=$(sips -g pixelWidth "$photo" | awk '/pixelWidth:/ { print $2 }')
   for w in 480 640 960 1200 1600; do
     local out="$OUT/$2/${3}${w}.webp"
@@ -103,26 +113,44 @@ convert() { # $1=source photo  $2=slug  $3=optional filename prefix (e.g. "view2
       echo "  ! $2/${3}${w}.webp 건너뜀 — 원본이 ${src_w}px. srcset 에서도 뺄 것."
       continue
     fi
-    if [ "$out" -nt "$SRC/$1" ]; then continue; fi
-    cwebp -quiet -q 82 -metadata none ${4:+-crop $4} -resize "$w" 0 "$photo" -o "$out" &
+    if [ "$out" -nt "$source" ]; then continue; fi
+    cwebp -quiet -q 82 -metadata none -resize "$w" 0 "$photo" -o "$out" &
   done
   wait
   echo "→ $2/${3}* (원본 ${src_w}px)"
 }
 
 
-convert "고속도로 위 소실점-2026/원근맞춤.jpg"                               highway-vanishing-point
-convert "고속도로 위 소실점-2026/원근맞춤2.jpg"                              highway-vanishing-point view2-
+# the artist's re-shoot (2026-11-29) in place of the first two photos, which
+# are in ../proposal/arts/_old-2026-11-29: the three reliefs together lead,
+# then each alone — white, brown, black. The two names that had gone out
+# carry v2-; the rest are new
+convert "고속도로 위 소실점-2026/소실점_메인.jpg"                             highway-vanishing-point v2-
+convert "고속도로 위 소실점-2026/소실점2.jpg"                                highway-vanishing-point view2-v2-
+convert "고속도로 위 소실점-2026/소실점3.jpg"                                highway-vanishing-point view3-
+convert "고속도로 위 소실점-2026/소실점4.jpg"                                highway-vanishing-point view4-
+convert "고속도로 위 소실점-2026/소실점5.jpg"                                highway-vanishing-point view5-
+convert "고속도로 위 소실점-2026/소실점6.jpg"                                highway-vanishing-point view6-
+convert "고속도로 위 소실점-2026/소실점7.jpg"                                highway-vanishing-point view7-
+convert "고속도로 위 소실점-2026/소실점8.jpg"                                highway-vanishing-point view8-
+convert "고속도로 위 소실점-2026/소실점9.jpg"                                highway-vanishing-point view9-
+convert "고속도로 위 소실점-2026/소실점10.jpg"                               highway-vanishing-point view10-
+convert "고속도로 위 소실점-2026/소실점11.jpg"                               highway-vanishing-point view11-
 
 convert "로드킬-2026/IMG_6308.jpg"                                       imprinted-in-negative
 convert "로드킬-2026/IMG_6309.jpg"                                       imprinted-in-negative view2-
 convert "로드킬-2026/IMG_6310.jpg"                                       imprinted-in-negative view3-
 
-# rows 0–21 and 2765–2786 of this one are a white band, not the room
-convert "좁은 문-2026/5 복사본.jpg"                                        the-narrow-gate "" "0 22 2057 2743"
-convert "좁은 문-2026/IMG_6324 복사본.jpg"                                 the-narrow-gate view2-
-convert "좁은 문-2026/IMG_6326 복사본.jpg"                                 the-narrow-gate view3-
-convert "좁은 문-2026/IMG_6328 복사본.jpg"                                 the-narrow-gate view4-
+# the artist's second set (2026-11-28) replaced the first four, which are in
+# ../proposal/arts/_old-2026-11. Its first and third were re-shot, the
+# background redone (2026-11-29; the two they replaced are in
+# _old-2026-11-29), so those two carry v3-, the other two still v2-. The
+# re-shot arch is view2-v3-, not view3-: it hung second for one commit, and a
+# name that has gone out stays with its photo
+convert "좁은 문-2026/좁은문1.jpg"                                          the-narrow-gate v3-
+convert "좁은 문-2026/좁은문2.jpg"                                          the-narrow-gate view2-v2-
+convert "좁은 문-2026/좁은문3.jpg"                                          the-narrow-gate view2-v3-
+convert "좁은 문-2026/좁은문4.jpg"                                          the-narrow-gate view4-v2-
 
 convert "폐허풍경(beyond the predetermined)/완성본 전경 복사본.jpg"                beyond-the-predetermined v2-
 convert "폐허풍경(beyond the predetermined)/IMG_6226.jpg"                  beyond-the-predetermined view2-
@@ -180,6 +208,9 @@ convert "응시/IMG_8650.jpeg"                                             colle
 convert "응시/IMG_8651.jpeg"                                             collective-gaze view8-
 convert "응시/IMG_8654.jpeg"                                             collective-gaze view9-
 
+# the three reliefs together on black lead (the artist, 2026-11-28); the
+# photo that led before hangs first under it
+convert "이방인/이방인메인.png"                                             the-stranger v3-
 convert "이방인/IMG_9172.jpeg"                                            the-stranger v2-
 convert "이방인/IMG_9166.jpeg"                                            the-stranger view2-
 convert "이방인/IMG_9171.jpeg"                                            the-stranger view3-
@@ -199,12 +230,17 @@ convert "손/IMG_8608.jpeg"                                              a-hand
 convert "손/IMG_8609.jpeg"                                              a-hand view2-
 convert "손/IMG_8610.jpeg"                                              a-hand view3-
 
+# the concept diagram (view6-) leads; ko-viewN- are the Korean page's — WORKS.md
+convert "두 세개의 연못/스크린샷 2026-08-20 12.41.51.png"                        the-pool-of-two-worlds view6-
 convert "두 세개의 연못/IMG_9095.jpg"                                        the-pool-of-two-worlds
 convert "두 세개의 연못/IMG_9093.jpg"                                        the-pool-of-two-worlds view2-
 convert "두 세개의 연못/1.png"                                               the-pool-of-two-worlds view3-
 convert "두 세개의 연못/2.png"                                               the-pool-of-two-worlds view4-
 convert "두 세개의 연못/스크린샷 2026-08-20 12.41.38.png"                        the-pool-of-two-worlds view5-
-convert "두 세개의 연못/스크린샷 2026-08-20 12.41.51.png"                        the-pool-of-two-worlds view6-
+convert "두 세개의 연못/연못1_kr.png"                                         the-pool-of-two-worlds ko-view6-
+convert "두 세개의 연못/연못2_kr.png"                                         the-pool-of-two-worlds ko-view3-
+convert "두 세개의 연못/연못3_kr.png"                                         the-pool-of-two-worlds ko-view4-
+convert "두 세개의 연못/연못4.png"                                            the-pool-of-two-worlds ko-view5-
 
 # the third photo leads (the artist, 2026-11-15), so it and the two it moved
 # down carry v2-
@@ -217,7 +253,12 @@ convert "얼굴/IMG_9086.jpeg"                                             a-fac
 convert "얼굴/IMG_8594.jpeg"                                             a-face view2-
 convert "얼굴/IMG_8598.jpeg"                                             a-face view3-
 
-convert "새로운 수-2024/新数字.pdf"                                         a-new-number
+# Pages 2–15 are the same sheet of ones, pixel for pixel, so one file hangs
+# fourteen times (fetched once); page 16 is where the ones stop. The first
+# page went out lossy as a-new-number/*.webp; drawn lossless it is v2-.
+convert "새로운 수-2024/新数字.pdf#1"                                       a-new-number v2-
+convert "새로운 수-2024/新数字.pdf#2"                                       a-new-number page2-
+convert "새로운 수-2024/新数字.pdf#16"                                      a-new-number page16-
 
 convert "멋진 신세계/IMG_3208.jpeg"                                         brave-new-world
 convert "멋진 신세계/IMG_2581.jpeg"                                         brave-new-world view2-v2-
