@@ -41,11 +41,11 @@ their pages leave it out (— below). Both wait for the artist (TODO.md).
 | mowing-the-lawn | Mowing the Lawn | 잔디 자르기 | 2025 | — | 20 × 20 × 10 cm | 4 |
 | a-face | A Face | 얼굴 | 2025 | Ceramic | 20 × 20 × 20 cm | 3 |
 | collective-gaze | Collective Gaze | 응시 | 2025 | Glazed ceramic | 40 × 40 × 80 cm | 9 |
-| the-stranger | The Stranger | 이방인 | 2025 | Glazed ceramic | 30 × 20 cm | 3 |
+| the-stranger | The Stranger | 이방인 | 2025 | Glazed ceramic | 30 × 20 cm | 4 |
 | arhats-little-beings | Arhats – Little Beings | 나한들 – 작은 존재들 | 2025 | Glazed ceramic | Dimensions variable | 5 |
-| the-pool-of-two-worlds | The Pool of Two Worlds | 두 세개의 연못 | 2025 | Plaster on wood panel | 30 × 30 × 50 cm | 6 |
+| the-pool-of-two-worlds | The Pool of Two Worlds | 두 세개의 연못 | 2025 | Plaster on wood panel | 30 × 30 × 50 cm | 6 (+4 KO) |
 | a-hand | A Hand | 손 | 2025 | Ceramic | 25 × 9 × 4 cm | 3 |
-| a-new-number | A New Number | 새로운 수 | 2024 | — | Dimensions variable | PDF |
+| a-new-number | A New Number | 새로운 수 | 2024 | — | Dimensions variable | 16 pages |
 | brave-new-world | Brave New World | 멋진 신세계 | 2023 | Plastic resin, acrylic | Dimensions variable | 8 |
 | ecology | Ecology | 생태 | 2023 | Ceramic | 30 × 30 × 25 cm | 6 |
 | combustion | Combustion | 연소 | 2023 | Etching | 21 × 15 cm | 1 |
@@ -81,20 +81,34 @@ Notes:
   (`../proposal/arts/고속도로 위 소실점-2026/` …), kept as sent. 음각된's
   folder is "로드킬-2026" — the theme's name; the work's title is the sheet's
   (the owner, 2026-11-13). `the-narrow-gate` is two pieces, the arch
-  (50 × 15 × 200 cm) and the cube (70 × 70 × 70 cm); its first photo came
-  with a white band along the top and bottom, which `build-images.sh` trims
-  off (the band only, not the room).
+  (50 × 15 × 200 cm) and the cube (70 × 70 × 70 cm). On 2026-11-28 the
+  artist sent four new photos in place of the first four (kept in
+  `../proposal/arts/_old-2026-11/`), so all four files carry v2-.
+- `the-stranger` leads with the artist's picture of the three reliefs
+  together on black (2026-11-28), `v3-`; the photo that led before (`v2-`)
+  hangs first under it, then the other two.
+- `the-pool-of-two-worlds` leads with the concept diagram (the artist,
+  2026-11-28): `view6-` on the English page, the plaster model (the old hero)
+  under the tombstone. The Korean page hangs the same pictures lettered in
+  Korean, which the artist sent that day: `ko-view6-`, `ko-view3-`,
+  `ko-view4-`, and `ko-view5-` (the renders, no words, without the black
+  bands).
 - `mowing-the-lawn` leads with the artist's third photo, the hole seen from
   above (the owner, 2026-11-15); its hero and the two photos it moved down
   (`view2-v2-`, `view3-v2-`) carry v2-, since the first names had already
   gone out under the year-long cache.
 - `a-new-number` is a PDF, not a photo: sixteen A4 pages of one number,
-  "0.111…". Its page hangs the first page as the image and links the whole
-  PDF under it (`public/works/a-new-number/a-new-number.pdf`, as sent).
+  "0.111…". Its page hangs the first page as the image, then every page in
+  order, three to a row; the PDF itself is no longer served (the artist,
+  2026-11-28). The pages are drawn lossless from the vector (a few KB each),
+  so the first page, which went out lossy, is now `v2-`. Pages 2–15 are the
+  same sheet, so one file (`page2-`) hangs fourteen times; page 16
+  (`page16-`) is where the ones stop.
 - The artist's CV (`../proposal/arts/작가약력.pdf`) is `public/cv/` and the CV
   section of the exhibition page. The Korean CV the artist sent on 2026-11-27
   is `/cv/ko`, as sent (one misspelling corrected: 앤트워트 → 앤트워프), with
-  the ORIGIN SEOUL 2026 line first as on the English page. The exhibition
+  the ORIGIN SEOUL 2026 line first as on the English page; its awards are
+  the wording the artist sent on 2026-11-28. The exhibition
   page's CV stays English in both languages: that page is the record of an
   exhibition that is over.
 

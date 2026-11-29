@@ -85,7 +85,9 @@ python3 scripts/build-qr.py [--mm N] [--clear] [/path ...]   # print-ready QR fo
   `sizes` silently ships the next tier up to every phone. When bytes need
   cutting, add a tier that fits rather than lowering quality: a retina desktop
   paints the 1600 file at roughly 1:1, so compression artefacts there are not
-  hidden by downscaling. Quality stays at 82.
+  hidden by downscaling. Quality stays at 82 — except a page of a document
+  work (a PDF), which is drawn from the vector at each width and kept
+  lossless: a few KB, where lossy turns its small type to noise.
 - **HTTP caching** is configured in `public/_headers`: immutable for a year on
   `/img/*`, a month for icons, an hour for CSS/JS, revalidate for HTML.
   Filenames are not fingerprinted, so the year on images is a promise —
@@ -128,8 +130,10 @@ public/                          ← Cloudflare Pages output directory
   exhibitions/<name>/            self-contained exhibition mini-sites (see WORKS.md)
   css/site.css                   shared styles (design system)
   img/<slug>/{480,640,960,1200,1600}.webp  one folder per artwork (extra views: <slug>/view2-*.webp;
-                                 a replaced photo carries a v2- version, <slug>/v2-*.webp for a hero and
-                                 <slug>/view2-v2-*.webp for a view — see build-images.sh)
+                                 a replaced photo carries a version, <slug>/v2-*.webp for a hero and
+                                 <slug>/view2-v2-*.webp for a view; ko-* a Korean-lettered picture,
+                                 page<N>-* a document's page. A name says what a file is, not where it
+                                 hangs — see build-images.sh)
   manifest.webmanifest, manifest.ko.webmanifest   home-screen install (EN/KO)
   favicon.svg, icon-{192,512}.png   tab icon · app icon (scripts/build-icons.sh)
   vanishing-point.svg            the landing's background: the artist's drawing (its own

@@ -77,7 +77,11 @@ side under it.
   artist asked for the tags, 2026-11-08, and redrew them 2026-11-27). Every other photo of the work hangs
   below the tombstone as a `.work-view` plate, in the artist's order, with a
   short serif caption where one says something (detail, installation view,
-  side) and none otherwise.
+  side) and none otherwise. Both languages hang the same pictures, except
+  where the artist lettered one in Korean for the Korean page (The Pool of
+  Two Worlds). A document work hangs its pages instead (A New Number: the
+  first as the hero, the rest in a three-up grid in the page's own
+  `<style>`).
 - Spacing rhythm: multiples of ~6px (6 / 12 / 18 / 26 / 40). Eyeball it; do not
   invent a spacing framework.
 
@@ -105,8 +109,8 @@ side under it.
 - `.work-hero` / `.work-view` — the image plates on a detail page. `site.css`
   centres them; a page's own `<style>` sets only the `max-width` it wants.
 - `.tombstone` — serif muted "year · medium · size" line; also the line of a
-  work's themes, and under the thesis its PDF. A link in it — or in a plate's
-  caption (A New Number's PDF) — carries a hairline, no louder than the line.
+  work's themes, and under the thesis its PDF. A link in it carries a
+  hairline, no louder than the line.
 - `.notes` — the artist's notes. `/notes/` is the themes as a `.tree`, then
   the thesis title, and under it the PDF as a tombstone line (language, pages,
   size: it is 1.7 MB, so the reader is told before tapping). Each theme has
@@ -118,7 +122,9 @@ side under it.
   with is its text alone.
 - `.tree` — the themes as the artist drew them (2026-11-27): a nested `<ul>`,
   each name hanging from the one above by an ink ㄴ. The names are set like
-  `.bars` and are the only thing in it: no box, no photo.
+  `.bars`, each in its own ink-ruled box sized to the name, so it reads as a
+  door to its page (the artist, 2026-11-28); the ㄴ runs into the middle of
+  the box. Nothing else is in it: no photo.
 - `.cv` — the CV: a `<dl>` per section, the year in the caption serif beside
   its line. Built from tokens only, so it sits on the white wall (`/cv/`) and
   in the dark room (the exhibition page) unchanged. `/cv/ko` is the artist's
