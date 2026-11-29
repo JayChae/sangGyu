@@ -30,7 +30,7 @@ their pages leave it out (— below). Both wait for the artist (TODO.md).
 |---|---|---|---|---|---|---|
 | highway-vanishing-point | Highway Vanishing Point | 고속도로 위 소실점 | 2026 | — | 60 × 4 × 30 cm | 11 |
 | imprinted-in-negative | Imprinted in Negative | 음각된 | 2026 | — | Dimensions variable | 3 |
-| the-narrow-gate | The Narrow Gate | 좁은 문 | 2026 | — | 50 × 15 × 200 cm, 70 × 70 × 70 cm | 2 |
+| the-narrow-gate | The Narrow Gate | 좁은 문 | 2026 | — | 50 × 15 × 200 cm, 70 × 70 × 70 cm | 4 |
 | beyond-the-predetermined | Beyond the Predetermined | 폐허풍경 | 2026 | Plaster, metal powder | 200 × 200 × 200 cm | 10 |
 | oxidized-figures-10 | Open Lack – Oxidized Figures #10 | 산화형상 #10 | 2026 | Plaster, metal powder | 17 × 15 × 77 cm | 6 |
 | oxidized-figures-6 | Open Lack – Oxidized Figures #6 | 산화형상 #6 | 2025 | Plaster, metal powder | 10 × 10 × 30 cm | 6 |
@@ -83,11 +83,13 @@ Notes:
   (the owner, 2026-11-13). `the-narrow-gate` is two pieces, the arch
   (50 × 15 × 200 cm) and the cube (70 × 70 × 70 cm). On 2026-11-28 the
   artist sent four new photos in place of the first four (kept in
-  `../proposal/arts/_old-2026-11/`), and on 2026-11-29 two more in place of
-  those four, re-shot and the background redone (the four are in
-  `_old-2026-11-29/`): the cube before the arch leads, as it did, then the
-  arch alone — `v3-`, `view2-v3-`. The two photos of the pieces side by side
-  have no successor in that set and are off the page (TODO.md).
+  `../proposal/arts/_old-2026-11/`), so all four files carried v2-. On
+  2026-11-29 they re-shot two of them, the background redone — the first
+  (the hero, as before) and the third (the arch alone); the two they replaced
+  are in `_old-2026-11-29/`. The page still hangs four: `v3-`, `view2-v2-`,
+  `view2-v3-`, `view4-v2-`. The re-shot arch hangs third under a `view2-`
+  name because it went out second for one commit, when the two were read as
+  the whole set; a name says what a file is, not where it hangs.
 - `highway-vanishing-point` is three reliefs — black, white, brown. The
   artist's re-shoot of 2026-11-29, eleven photos in place of the first two
   (in `_old-2026-11-29/`), leads with the three together and hangs each
@@ -199,6 +201,8 @@ is that shortening of *Negativity and Identity* (TODO.md).
 The marks are the sheet's of 2026-11-27 (● only), its columns put in the
 order above. It marks no work with 흔적 or 음각 — not even 음각된 — so those
 two notes stand alone; that is the artist's to fill (TODO.md), not ours.
+Three rows are not the sheet's: `a-hand`, `skull` and `abstract-body-3`,
+which it leaves out, are marked 잔여적 감각 at the owner's word (2026-11-29).
 
 | work | residual-sensation | vanishing-point | negativity | trace | intaglio | oxidation | ruins-and-remnants |
 |---|---|---|---|---|---|---|---|
@@ -218,12 +222,15 @@ two notes stand alone; that is the artist's to fill (TODO.md), not ours.
 | the-stranger | ● | | | | | | |
 | arhats-little-beings | ● | | | | | | |
 | the-pool-of-two-worlds | ● | | | | | | |
+| a-hand | ● | | | | | | |
 | a-new-number | ● | | | | | | |
 | brave-new-world | ● | | | | | | |
 | ecology | ● | | ● | | | | |
 | combustion | ● | | ● | | | | |
 | untitled | ● | | | | | | |
+| skull | ● | | | | | | |
 | a-cushion | ● | | | | | | |
+| abstract-body-3 | ● | | | | | | |
 
 How the sheet's rows map onto the site:
 
@@ -233,8 +240,9 @@ How the sheet's rows map onto the site:
   고속도로 소실점 is `highway-vanishing-point` (고속도로 위 소실점 — the
   artist's folder and message). It has The Stranger as "이방인, 2023" again
   — see TODO.md.
-- Three works on the site are not on the sheet and carry no theme: `a-hand`,
-  `skull`, `abstract-body-3`. Cock and Imagine 재구성, on the sheet of
+- Three works on the site are not on the sheet: `a-hand`, `skull`,
+  `abstract-body-3`. All three are marked 잔여적 감각 all the same (see
+  above), so every work on the site carries it. Cock and Imagine 재구성, on the sheet of
   2026-11-08 but never sent, are not on this one either (TODO.md).
 
 ## Notes

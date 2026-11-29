@@ -141,11 +141,16 @@ convert "로드킬-2026/IMG_6308.jpg"                                       impr
 convert "로드킬-2026/IMG_6309.jpg"                                       imprinted-in-negative view2-
 convert "로드킬-2026/IMG_6310.jpg"                                       imprinted-in-negative view3-
 
-# the artist's third set (2026-11-29, re-shot, the background redone): two
-# photos in place of the second set's four, so both names carry v3-. The
-# second set is in ../proposal/arts/_old-2026-11-29, the first in _old-2026-11
-convert "좁은 문-2026/좁은문_메인.jpg"                                       the-narrow-gate v3-
-convert "좁은 문-2026/좁은문2.jpg"                                          the-narrow-gate view2-v3-
+# the artist's second set (2026-11-28) replaced the first four, which are in
+# ../proposal/arts/_old-2026-11. Its first and third were re-shot, the
+# background redone (2026-11-29; the two they replaced are in
+# _old-2026-11-29), so those two carry v3-, the other two still v2-. The
+# re-shot arch is view2-v3-, not view3-: it hung second for one commit, and a
+# name that has gone out stays with its photo
+convert "좁은 문-2026/좁은문1.jpg"                                          the-narrow-gate v3-
+convert "좁은 문-2026/좁은문2.jpg"                                          the-narrow-gate view2-v2-
+convert "좁은 문-2026/좁은문3.jpg"                                          the-narrow-gate view2-v3-
+convert "좁은 문-2026/좁은문4.jpg"                                          the-narrow-gate view4-v2-
 
 convert "폐허풍경(beyond the predetermined)/완성본 전경 복사본.jpg"                beyond-the-predetermined v2-
 convert "폐허풍경(beyond the predetermined)/IMG_6226.jpg"                  beyond-the-predetermined view2-
