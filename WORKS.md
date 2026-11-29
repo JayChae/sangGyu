@@ -28,9 +28,9 @@ their pages leave it out (— below). Both wait for the artist (TODO.md).
 
 | slug | title (EN) | title (KO) | year | medium | size | photos |
 |---|---|---|---|---|---|---|
-| highway-vanishing-point | Highway Vanishing Point | 고속도로 위 소실점 | 2026 | — | 60 × 4 × 30 cm | 2 |
+| highway-vanishing-point | Highway Vanishing Point | 고속도로 위 소실점 | 2026 | — | 60 × 4 × 30 cm | 11 |
 | imprinted-in-negative | Imprinted in Negative | 음각된 | 2026 | — | Dimensions variable | 3 |
-| the-narrow-gate | The Narrow Gate | 좁은 문 | 2026 | — | 50 × 15 × 200 cm, 70 × 70 × 70 cm | 4 |
+| the-narrow-gate | The Narrow Gate | 좁은 문 | 2026 | — | 50 × 15 × 200 cm, 70 × 70 × 70 cm | 2 |
 | beyond-the-predetermined | Beyond the Predetermined | 폐허풍경 | 2026 | Plaster, metal powder | 200 × 200 × 200 cm | 10 |
 | oxidized-figures-10 | Open Lack – Oxidized Figures #10 | 산화형상 #10 | 2026 | Plaster, metal powder | 17 × 15 × 77 cm | 6 |
 | oxidized-figures-6 | Open Lack – Oxidized Figures #6 | 산화형상 #6 | 2025 | Plaster, metal powder | 10 × 10 × 30 cm | 6 |
@@ -83,7 +83,19 @@ Notes:
   (the owner, 2026-11-13). `the-narrow-gate` is two pieces, the arch
   (50 × 15 × 200 cm) and the cube (70 × 70 × 70 cm). On 2026-11-28 the
   artist sent four new photos in place of the first four (kept in
-  `../proposal/arts/_old-2026-11/`), so all four files carry v2-.
+  `../proposal/arts/_old-2026-11/`), and on 2026-11-29 two more in place of
+  those four, re-shot and the background redone (the four are in
+  `_old-2026-11-29/`): the cube before the arch leads, as it did, then the
+  arch alone — `v3-`, `view2-v3-`. The two photos of the pieces side by side
+  have no successor in that set and are off the page (TODO.md).
+- `highway-vanishing-point` is three reliefs — black, white, brown. The
+  artist's re-shoot of 2026-11-29, eleven photos in place of the first two
+  (in `_old-2026-11-29/`), leads with the three together and hangs each
+  alone under it, in the artist's order: white ×3, brown ×3, black ×4. The
+  two names that had gone out carry v2- (`v2-`, `view2-v2-`); `view3-` to
+  `view11-` are new. The hero is wider than the one it replaced, so the
+  pinned rows' `--row` and the `sizes` of the cards beside it were measured
+  again.
 - `the-stranger` leads with the artist's picture of the three reliefs
   together on black (2026-11-28), `v3-`; the photo that led before (`v2-`)
   hangs first under it, then the other two.
