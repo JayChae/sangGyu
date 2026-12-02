@@ -124,18 +124,20 @@ convert() { # $1=source photo, or "<file>.pdf#N"  $2=slug  $3=optional filename 
 # the artist's re-shoot (2026-11-29) in place of the first two photos, which
 # are in ../proposal/arts/_old-2026-11-29: the three reliefs together lead,
 # then each alone — white, brown, black. The two names that had gone out
-# carry v2-; the rest are new
+# carry v2-; the rest are new. On 2026-12-02 the artist re-graded seven of
+# them (same shots, the colour cast taken out; the first grade is in
+# _old-2026-12-02), so those seven carry one version more
 convert "고속도로 위 소실점-2026/소실점_메인.jpg"                             highway-vanishing-point v2-
-convert "고속도로 위 소실점-2026/소실점2.jpg"                                highway-vanishing-point view2-v2-
-convert "고속도로 위 소실점-2026/소실점3.jpg"                                highway-vanishing-point view3-
+convert "고속도로 위 소실점-2026/소실점2.jpg"                                highway-vanishing-point view2-v3-
+convert "고속도로 위 소실점-2026/소실점3.jpg"                                highway-vanishing-point view3-v2-
 convert "고속도로 위 소실점-2026/소실점4.jpg"                                highway-vanishing-point view4-
 convert "고속도로 위 소실점-2026/소실점5.jpg"                                highway-vanishing-point view5-
-convert "고속도로 위 소실점-2026/소실점6.jpg"                                highway-vanishing-point view6-
+convert "고속도로 위 소실점-2026/소실점6.jpg"                                highway-vanishing-point view6-v2-
 convert "고속도로 위 소실점-2026/소실점7.jpg"                                highway-vanishing-point view7-
-convert "고속도로 위 소실점-2026/소실점8.jpg"                                highway-vanishing-point view8-
-convert "고속도로 위 소실점-2026/소실점9.jpg"                                highway-vanishing-point view9-
-convert "고속도로 위 소실점-2026/소실점10.jpg"                               highway-vanishing-point view10-
-convert "고속도로 위 소실점-2026/소실점11.jpg"                               highway-vanishing-point view11-
+convert "고속도로 위 소실점-2026/소실점8.jpg"                                highway-vanishing-point view8-v2-
+convert "고속도로 위 소실점-2026/소실점9.jpg"                                highway-vanishing-point view9-v2-
+convert "고속도로 위 소실점-2026/소실점10.jpg"                               highway-vanishing-point view10-v2-
+convert "고속도로 위 소실점-2026/소실점11.jpg"                               highway-vanishing-point view11-v2-
 
 convert "로드킬-2026/IMG_6308.jpg"                                       imprinted-in-negative
 convert "로드킬-2026/IMG_6309.jpg"                                       imprinted-in-negative view2-

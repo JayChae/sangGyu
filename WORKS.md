@@ -23,15 +23,20 @@ their folder name, the size in the artist's message of that day, the Korean
 title from the sheet. Their English titles are **drafts** — 음각된's is the
 artist's own phrase for it in the Roadkill note of 2026-11-08 ("life imprinted
 in negative" — a note since taken down), the other four plain
-translations — and their medium is not known yet, so
-their pages leave it out (— below). Both wait for the artist (TODO.md).
+translations — and wait for the artist (TODO.md). Their medium came later,
+in Korean, from the artist (2026-12-02) for three of them — 음각된 모피, 깃털;
+고속도로 위 소실점 산화철, 흑연, 석고; 좁은 문 산화철, 산화구리 — and is
+written in English here as a plain translation. The other two
+(잔디 자르기, 새로운 수) still have none, so their pages leave it out (— below).
+The same message changed 폐허풍경's medium from Instagram's "plaster, metal
+powder" to 산화철, 산화구리 (iron oxide, copper oxide).
 
 | slug | title (EN) | title (KO) | year | medium | size | photos |
 |---|---|---|---|---|---|---|
-| highway-vanishing-point | Highway Vanishing Point | 고속도로 위 소실점 | 2026 | — | 60 × 4 × 30 cm | 11 |
-| imprinted-in-negative | Imprinted in Negative | 음각된 | 2026 | — | Dimensions variable | 3 |
-| the-narrow-gate | The Narrow Gate | 좁은 문 | 2026 | — | 50 × 15 × 200 cm, 70 × 70 × 70 cm | 4 |
-| beyond-the-predetermined | Beyond the Predetermined | 폐허풍경 | 2026 | Plaster, metal powder | 200 × 200 × 200 cm | 10 |
+| highway-vanishing-point | Highway Vanishing Point | 고속도로 위 소실점 | 2026 | Iron oxide, graphite, plaster | 60 × 4 × 30 cm | 11 |
+| imprinted-in-negative | Imprinted in Negative | 음각된 | 2026 | Fur, feathers | Dimensions variable | 3 |
+| the-narrow-gate | The Narrow Gate | 좁은 문 | 2026 | Iron oxide, copper oxide | 50 × 15 × 200 cm, 70 × 70 × 70 cm | 4 |
+| beyond-the-predetermined | Beyond the Predetermined | 폐허풍경 | 2026 | Iron oxide, copper oxide | 200 × 200 × 200 cm | 10 |
 | oxidized-figures-10 | Open Lack – Oxidized Figures #10 | 산화형상 #10 | 2026 | Plaster, metal powder | 17 × 15 × 77 cm | 6 |
 | oxidized-figures-6 | Open Lack – Oxidized Figures #6 | 산화형상 #6 | 2025 | Plaster, metal powder | 10 × 10 × 30 cm | 6 |
 | oxidized-figures-5 | Open Lack – Oxidized Figures #5 | 산화형상 #5 | 2025 | Plaster, metal powder | 15 × 10 × 34 cm | 6 |
@@ -95,9 +100,14 @@ Notes:
   (in `_old-2026-11-29/`), leads with the three together and hangs each
   alone under it, in the artist's order: white ×3, brown ×3, black ×4. The
   two names that had gone out carry v2- (`v2-`, `view2-v2-`); `view3-` to
-  `view11-` are new. The hero is wider than the one it replaced, so the
-  pinned rows' `--row` and the `sizes` of the cards beside it were measured
-  again.
+  `view11-` are new. On 2026-12-02 the artist sent the set again with seven
+  of the singles re-graded — the same shots at the same pixel size, the
+  green-grey cast taken out (the first grade is in `_old-2026-12-02/`).
+  The hero and the three that came back byte for byte the same (one white,
+  two brown) keep their names; the seven carry one version more
+  (`view2-v3-`, `view3-v2-`, `view6-v2-`, `view8-v2-` to `view11-v2-`).
+  The hero is wider than the one it replaced, so the pinned rows' `--row`
+  and the `sizes` of the cards beside it were measured again.
 - `the-stranger` leads with the artist's picture of the three reliefs
   together on black (2026-11-28), `v3-`; the photo that led before (`v2-`)
   hangs first under it, then the other two.
