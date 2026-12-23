@@ -12,48 +12,51 @@ and nowhere else, so this file is the only place the order is kept.
 
 Titles, years, media and sizes are the artist's captions on Instagram
 (@s_an9_9_artworksofarts), checked against the photo folders the artist sent
-in August 2026 (`arts/<Korean folder name>/`). The Korean titles are
-the artist's folder names — except 두 세계의 연못, whose folder says 두 세개의:
-the artist writes 두 세계의 in the notes of 2026-11-08 and in the chat of
-2026-11-27, and the English title agrees (the owner, 2026-12-23). Work pages carry only title, year, medium and size —
-no descriptions, by the artist's request.
+in August 2026 (`arts/<Korean folder name>/`). Where the artist has since
+answered otherwise (2026-12-23), the answer stands: *Combustion* is the copper
+plate itself, not an etching, and the *Oxidized Figures* are all 2026. The
+Korean titles are the artist's folder names, except three: 집단응시 (folder:
+응시) and 작은 존재 – 나한들 (folder: 나한들 – 작은 존재들), both answers of that
+day, and 두 세계의 연못 (folder: 두 세개의), as the artist writes it in the
+notes of 2026-11-08 and the chat of 2026-11-27 (the owner, 2026-12-23). Work pages carry only title,
+year, medium and size — no descriptions, by the artist's request.
 
 The five works sent on 2026-11-13 are not on Instagram (its newest twelve
 posts, April–June 2026, are other works, and older posts no longer show
 without logging in), so for them the sources are the artist's own: the year in
 their folder name, the size in the artist's message of that day, the Korean
-title from the sheet. Their English titles are **drafts** — 음각된's is the
-artist's own phrase for it in the Roadkill note of 2026-11-08 ("life imprinted
-in negative" — a note since taken down), the other four plain
-translations — and wait for the artist (TODO.md). Their medium came later,
-in Korean, from the artist (2026-12-01) for three of them, and is written in
-English here as a plain translation. The other two
-(잔디 자르기, 새로운 수) still have none, so their pages leave it out (— below).
-The same message changed 폐허풍경's medium from Instagram's "plaster, metal
-powder" to 산화철, 산화구리 (iron oxide, copper oxide).
+title from the sheet. The medium came later, in Korean: on 2026-12-01 for
+고속도로 위 소실점, 좁은 문 and 음각된, on 2026-12-23 for 잔디 자르기 and
+새로운 수 (믹스미디어, the artist's spelling). The message of 2026-12-01 also
+changed 폐허풍경's from Instagram's "plaster, metal powder" to 산화철,
+산화구리. The English is our plain translation. The artist confirmed the titles
+of the four works on the site and the wording of the iron oxide materials
+(2026-12-23). 음각된's title and medium (fur, feathers) are still **drafts**
+(TODO.md); the title is the artist's own phrase in the Roadkill note of
+2026-11-08 ("life imprinted in negative" — a note since taken down).
 
 | slug | title (EN) | title (KO) | year | medium | size | photos |
 |---|---|---|---|---|---|---|
-| highway-vanishing-point | Highway Vanishing Point | 고속도로 위 소실점 | 2026 | Iron oxide, graphite, plaster | 60 × 4 × 30 cm | 11 |
+| highway-vanishing-point | Highway Vanishing Point | 고속도로 위 소실점 | 2026 | Iron oxide, graphite, plaster | 60 × 4 × 30 cm each | 11 |
 | the-narrow-gate | The Narrow Gate | 좁은 문 | 2026 | Iron oxide, copper oxide | 50 × 15 × 200 cm, 70 × 70 × 70 cm | 4 |
 | beyond-the-predetermined | Beyond the Predetermined | 폐허풍경 | 2026 | Iron oxide, copper oxide | 200 × 200 × 200 cm | 10 |
 | oxidized-figures-10 | Open Lack – Oxidized Figures #10 | 산화형상 #10 | 2026 | Plaster, metal powder | 17 × 15 × 77 cm | 6 |
-| oxidized-figures-6 | Open Lack – Oxidized Figures #6 | 산화형상 #6 | 2025 | Plaster, metal powder | 10 × 10 × 30 cm | 6 |
-| oxidized-figures-5 | Open Lack – Oxidized Figures #5 | 산화형상 #5 | 2025 | Plaster, metal powder | 15 × 10 × 34 cm | 6 |
-| oxidized-figures-3 | Open Lack – Oxidized Figures #3 | 산화형상 #3 | 2025 | Plaster, metal powder | 8 × 9 × 30 cm | 6 |
-| oxidized-figures-2 | Open Lack – Oxidized Figures #2 | 산화형상 #2 | 2025 | Plaster, metal powder | 7 × 9 × 20 cm | 6 |
+| oxidized-figures-6 | Open Lack – Oxidized Figures #6 | 산화형상 #6 | 2026 | Plaster, metal powder | 10 × 10 × 30 cm | 6 |
+| oxidized-figures-5 | Open Lack – Oxidized Figures #5 | 산화형상 #5 | 2026 | Plaster, metal powder | 15 × 10 × 34 cm | 6 |
+| oxidized-figures-3 | Open Lack – Oxidized Figures #3 | 산화형상 #3 | 2026 | Plaster, metal powder | 8 × 9 × 30 cm | 6 |
+| oxidized-figures-2 | Open Lack – Oxidized Figures #2 | 산화형상 #2 | 2026 | Plaster, metal powder | 7 × 9 × 20 cm | 6 |
 | self-portrait | Self-Portrait | 자소상 | 2025 | Plaster, animal horn | 40 × 20 × 40 cm | 4 |
-| mowing-the-lawn | Mowing the Lawn | 잔디 자르기 | 2025 | — | 20 × 20 × 10 cm | 4 |
+| mowing-the-lawn | Mowing the Lawn | 잔디 자르기 | 2025 | Mixed media | 20 × 20 × 10 cm | 4 |
 | a-face | A Face | 얼굴 | 2025 | Ceramic | 20 × 20 × 20 cm | 3 |
-| collective-gaze | Collective Gaze | 응시 | 2025 | Glazed ceramic | 40 × 40 × 80 cm | 9 |
+| collective-gaze | Collective Gaze | 집단응시 | 2025 | Glazed ceramic | 40 × 40 × 80 cm | 9 |
 | the-stranger | The Stranger | 이방인 | 2025 | Glazed ceramic | 30 × 20 cm | 4 |
-| arhats-little-beings | Arhats – Little Beings | 나한들 – 작은 존재들 | 2025 | Glazed ceramic | Dimensions variable | 5 |
+| arhats-little-beings | Arhats – Little Beings | 작은 존재 – 나한들 | 2025 | Glazed ceramic | Dimensions variable | 5 |
 | the-pool-of-two-worlds | The Pool of Two Worlds | 두 세계의 연못 | 2025 | Plaster on wood panel | 30 × 30 × 50 cm | 6 (+4 KO) |
 | a-hand | A Hand | 손 | 2025 | Ceramic | 25 × 9 × 4 cm | 3 |
-| a-new-number | A New Number | 새로운 수 | 2024 | — | Dimensions variable | 16 pages |
+| a-new-number | A New Number | 새로운 수 | 2024 | Mixed media | Dimensions variable | 16 pages |
 | brave-new-world | Brave New World | 멋진 신세계 | 2023 | Plastic resin, acrylic | Dimensions variable | 8 |
 | ecology | Ecology | 생태 | 2023 | Ceramic | 30 × 30 × 25 cm | 6 |
-| combustion | Combustion | 연소 | 2023 | Etching | 21 × 15 cm | 1 |
+| combustion | Combustion | 연소 | 2023 | Copper plate | 21 × 15 cm | 1 |
 | untitled | Untitled | 무제 | 2023 | Lithograph | 20 × 20 cm | 1 |
 | skull | Skull | 해골 | 2023 | Lithograph | 30 × 40 cm | 7 |
 | a-cushion | A Cushion | 쿠션 | 2022 | Granite, marble | 22 × 22 × 10 cm | 3 |
@@ -82,9 +85,9 @@ Notes:
 - Renamed in that update: the head with the tongue was "Untitled" and is now
   **A Face** (`a-face`); `untitled` is now the 2023 lithograph. The
   "산화형상" series is titled *Open Lack – Oxidized Figures #N*. "The Stranger
-  (Triptych)" is now just *The Stranger* (three glazed ceramic reliefs, 2025 —
-  Instagram also lists a 2023 plaster relief of the same name, 34 × 24 cm,
-  which is not on the site). *A Cushion* is granite and marble (2022), not
+  (Triptych)" is now just *The Stranger* (three glazed ceramic reliefs, 2025,
+  confirmed by the artist 2026-12-23 — Instagram also lists a 2023 plaster
+  relief of the same name, 34 × 24 cm, which is not on the site). *A Cushion* is granite and marble (2022), not
   ceramic.
 - `oxidized-figures-2`'s photos are 1546/1506 px wide, so it has no 1600 tier.
 - The 2026-11-13 works came as folders named "<title>-<year>"
@@ -96,7 +99,8 @@ Notes:
   hero (2026-11-29) and the arch alone (2026-11-29, and again 2026-12-02). The
   photos replaced are in `_old-2026-11/`, `_old-2026-11-29/` and
   `_old-2026-12-14/`.
-- `highway-vanishing-point` is three reliefs — black, white, brown. The three
+- `highway-vanishing-point` is three reliefs — black, white, brown — and its
+  size is that of one of them (the artist, 2026-12-23). The three
   together lead and each hangs alone under them, in the artist's order: white
   ×3, brown ×3, black ×4. The set is the re-shoot of 2026-11-29, seven of the
   singles re-graded (the green-grey cast taken out, 2026-12-01) and the hero
@@ -110,7 +114,8 @@ Notes:
   under the tombstone. The Korean page hangs the same pictures lettered in
   Korean, which the artist sent that day: `ko-view6-`, `ko-view3-`,
   `ko-view4-`, and `ko-view5-` (the renders, no words, without the black
-  bands).
+  bands). The 3D program's menu showing in the renders stays (the artist,
+  2026-12-23).
 - `mowing-the-lawn` leads with the artist's third photo, the hole seen from
   above (the owner, 2026-11-15); its hero and the two photos it moved down
   (`view2-v2-`, `view3-v2-`) carry v2-, since the first names had already
@@ -121,7 +126,8 @@ Notes:
   the PDF itself is no longer served (the artist, 2026-11-27). The pages are drawn lossless from the vector (a few KB each),
   so the first page, which went out lossy, is now `v2-`. Pages 2–15 are the
   same sheet, so one file (`page2-`) hangs fourteen times; page 16
-  (`page16-`) is where the ones stop.
+  (`page16-`) is where the ones stop. It has no installation photos, and
+  stays so (the artist, 2026-12-23).
 - The artist's CV (`arts/작가약력.pdf`) is `public/cv/` and the CV
   section of the exhibition page. The Korean CV the artist sent on 2026-11-27
   is `/cv/ko`, as sent (one misspelling corrected: 앤트워트 → 앤트워프), with
@@ -199,7 +205,7 @@ tables below. The names are the artist's headings; *Negative Space* and
 The marks are the sheet's (V there, ● here). It names four rows and no more,
 so every other work carries no tag. It has no column for the statement, and
 marks nothing with 음공간 or 흔적, so those three notes are their text alone;
-that is the artist's to fill (TODO.md), not ours.
+the artist confirmed 음공간 and 흔적 stay so (2026-12-23).
 
 | work | pushed-aside | vanishing-point | oxidation | negative-space | trace | ruins-and-debris |
 |---|---|---|---|---|---|---|
@@ -213,7 +219,7 @@ that is the artist's to fill (TODO.md), not ours.
 | oxidized-figures-2 | | | ● | | | ● |
 
 "산화연작#, 2026" on the sheet is one row for the five *Open Lack – Oxidized
-Figures* (four of them are 2025 on the site — TODO.md); "고속도로 소실점" is `highway-vanishing-point` (고속도로 위 소실점 — the
+Figures*; "고속도로 소실점" is `highway-vanishing-point` (고속도로 위 소실점 — the
 artist's folder and message).
 
 ## Notes
