@@ -1,0 +1,7 @@
+# Notes that came down on 2026-12-23, so a link already shared still lands
+# (Cloudflare Pages; :splat carries the "ko" of the Korean page).
+# scripts/serve.py does not follow these; Cloudflare and wrangler do.
+/notes/intaglio/* /notes/negative-space/:splat 301
+/notes/ruins-and-remnants/* /notes/ruins-and-debris/:splat 301
+/notes/negativity/* /notes/pushed-aside/:splat 301
+/notes/residual-sensation/* /notes/pushed-aside/:splat 301

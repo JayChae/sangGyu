@@ -13,8 +13,8 @@
    work page tags the themes the artist's sheet marks it with, linking to
    their notes, and leads back to the list and nowhere else: no prev/next
    chain. The notes page draws the themes as the artist's tree, each branch
-   under the one WORKS.md hangs it from, named as its tag; each theme's own
-   page carries its note's name and hangs the works the sheet marks with it,
+   under the one WORKS.md hangs it from; each theme's own page carries
+   its name and hangs the works the sheet marks with it,
    newest first, as WORKS.md's works table (the pins are the list's alone).
 4. a plates strip carries one dot per photo, in both locales.
 
@@ -135,13 +135,12 @@ if set(pinned) - set(rows):
     errors.append("WORKS.md: pins %s, not in the works table"
                   % sorted(set(pinned) - set(rows)))
 # the artist's themes, their tree read top to bottom: the theme each hangs
-# under, the name a work page's tag (and the tree) gives it, per locale, and
-# the heading of its note. A nested list reads top to bottom too, so a page
-# draws exactly these rows, in this order, or the table is not a tree.
+# under, and its name per locale — on a work page's tag, in the tree and over
+# its note. A nested list reads top to bottom too, so a page draws
+# exactly these rows, in this order, or the table is not a tree.
 theme_rows = table("theme")[1]
 under = {r[0]: r[1] for r in theme_rows}
 themes = {r[0]: {"index.html": r[2], "ko.html": r[3]} for r in theme_rows}
-note_names = {r[0]: {"index.html": r[4], "ko.html": r[5]} for r in theme_rows}
 # the artist's sheet: a column per theme, ● where it marks a work
 header, sheet = table("work")
 if header[1:] != list(themes):
@@ -228,7 +227,7 @@ else:
             if not exists(note):
                 continue  # check 1 has already reported the tree's broken link
             html = note.read_text(encoding="utf-8")
-            label = note_names[theme][name]
+            label = themes[theme][name]
             h1 = attr(html, r'<h1 itemprop="name">([^<]+)</h1>')
             check(note, h1 and unescape(h1) == label, f"its <h1> must read {label!r}")
             hung = slugs(work_link, html)

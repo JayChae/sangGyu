@@ -42,14 +42,14 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/ko" />
   </url>
   <url>
-    <loc>https://sanggyu.pages.dev/notes/residual-sensation/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/residual-sensation/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/residual-sensation/ko" />
+    <loc>https://sanggyu.pages.dev/notes/pushed-aside/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/pushed-aside/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/pushed-aside/ko" />
   </url>
   <url>
-    <loc>https://sanggyu.pages.dev/notes/residual-sensation/ko</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/residual-sensation/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/residual-sensation/ko" />
+    <loc>https://sanggyu.pages.dev/notes/pushed-aside/ko</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/pushed-aside/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/pushed-aside/ko" />
   </url>
   <url>
     <loc>https://sanggyu.pages.dev/notes/vanishing-point/</loc>
@@ -62,14 +62,24 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/vanishing-point/ko" />
   </url>
   <url>
-    <loc>https://sanggyu.pages.dev/notes/negativity/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/negativity/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/negativity/ko" />
+    <loc>https://sanggyu.pages.dev/notes/oxidation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/oxidation/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/oxidation/ko" />
   </url>
   <url>
-    <loc>https://sanggyu.pages.dev/notes/negativity/ko</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/negativity/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/negativity/ko" />
+    <loc>https://sanggyu.pages.dev/notes/oxidation/ko</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/oxidation/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/oxidation/ko" />
+  </url>
+  <url>
+    <loc>https://sanggyu.pages.dev/notes/negative-space/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/negative-space/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/negative-space/ko" />
+  </url>
+  <url>
+    <loc>https://sanggyu.pages.dev/notes/negative-space/ko</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/negative-space/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/negative-space/ko" />
   </url>
   <url>
     <loc>https://sanggyu.pages.dev/notes/trace/</loc>
@@ -82,34 +92,14 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/trace/ko" />
   </url>
   <url>
-    <loc>https://sanggyu.pages.dev/notes/intaglio/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/intaglio/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/intaglio/ko" />
+    <loc>https://sanggyu.pages.dev/notes/ruins-and-debris/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/ruins-and-debris/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/ruins-and-debris/ko" />
   </url>
   <url>
-    <loc>https://sanggyu.pages.dev/notes/intaglio/ko</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/intaglio/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/intaglio/ko" />
-  </url>
-  <url>
-    <loc>https://sanggyu.pages.dev/notes/oxidation/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/oxidation/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/oxidation/ko" />
-  </url>
-  <url>
-    <loc>https://sanggyu.pages.dev/notes/oxidation/ko</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/oxidation/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/oxidation/ko" />
-  </url>
-  <url>
-    <loc>https://sanggyu.pages.dev/notes/ruins-and-remnants/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/ruins-and-remnants/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/ruins-and-remnants/ko" />
-  </url>
-  <url>
-    <loc>https://sanggyu.pages.dev/notes/ruins-and-remnants/ko</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/ruins-and-remnants/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/ruins-and-remnants/ko" />
+    <loc>https://sanggyu.pages.dev/notes/ruins-and-debris/ko</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/notes/ruins-and-debris/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/notes/ruins-and-debris/ko" />
   </url>
   <url>
     <loc>https://sanggyu.pages.dev/works/a-cushion/</loc>
@@ -230,16 +220,6 @@
     <loc>https://sanggyu.pages.dev/works/highway-vanishing-point/ko</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/works/highway-vanishing-point/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/works/highway-vanishing-point/ko" />
-  </url>
-  <url>
-    <loc>https://sanggyu.pages.dev/works/imprinted-in-negative/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/works/imprinted-in-negative/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/works/imprinted-in-negative/ko" />
-  </url>
-  <url>
-    <loc>https://sanggyu.pages.dev/works/imprinted-in-negative/ko</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sanggyu.pages.dev/works/imprinted-in-negative/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://sanggyu.pages.dev/works/imprinted-in-negative/ko" />
   </url>
   <url>
     <loc>https://sanggyu.pages.dev/works/</loc>

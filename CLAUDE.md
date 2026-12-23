@@ -140,6 +140,7 @@ public/                          ← Cloudflare Pages output directory
                                  comment says what was changed from the artist's file)
   sitemap.xml, robots.txt        every indexable page (EN + KO) with hreflang alternates
   _headers                       Cache-Control rules
+  _redirects                     old notes' URLs → the notes that replaced them
 scripts/                         pages.py (URL model) · build-images.sh · build-icons.sh · build-qr.py · serve.py · check-links.py
 print/                           not served — QR codes for print (scripts/build-qr.py; SVG for print, PNG at 600 dpi, both 50 mm; -clear.png has no background)
 ```

@@ -121,35 +121,25 @@ convert() { # $1=source photo, or "<file>.pdf#N"  $2=slug  $3=optional filename 
 }
 
 
-# the artist's re-shoot (2026-11-29) in place of the first two photos, which
-# are in ../proposal/arts/_old-2026-11-29: the three reliefs together lead,
-# then each alone — white, brown, black. The two names that had gone out
-# carry v2-; the rest are new
-convert "고속도로 위 소실점-2026/소실점_메인.jpg"                             highway-vanishing-point v2-
-convert "고속도로 위 소실점-2026/소실점2.jpg"                                highway-vanishing-point view2-v2-
-convert "고속도로 위 소실점-2026/소실점3.jpg"                                highway-vanishing-point view3-
+# the three reliefs together lead, then each alone — white, brown, black. A
+# version prefix goes up each time the artist replaces that photo (WORKS.md)
+convert "고속도로 위 소실점-2026/소실점_메인.jpg"                             highway-vanishing-point v3-
+convert "고속도로 위 소실점-2026/소실점2.jpg"                                highway-vanishing-point view2-v3-
+convert "고속도로 위 소실점-2026/소실점3.jpg"                                highway-vanishing-point view3-v2-
 convert "고속도로 위 소실점-2026/소실점4.jpg"                                highway-vanishing-point view4-
 convert "고속도로 위 소실점-2026/소실점5.jpg"                                highway-vanishing-point view5-
-convert "고속도로 위 소실점-2026/소실점6.jpg"                                highway-vanishing-point view6-
+convert "고속도로 위 소실점-2026/소실점6.jpg"                                highway-vanishing-point view6-v2-
 convert "고속도로 위 소실점-2026/소실점7.jpg"                                highway-vanishing-point view7-
-convert "고속도로 위 소실점-2026/소실점8.jpg"                                highway-vanishing-point view8-
-convert "고속도로 위 소실점-2026/소실점9.jpg"                                highway-vanishing-point view9-
-convert "고속도로 위 소실점-2026/소실점10.jpg"                               highway-vanishing-point view10-
-convert "고속도로 위 소실점-2026/소실점11.jpg"                               highway-vanishing-point view11-
+convert "고속도로 위 소실점-2026/소실점8.jpg"                                highway-vanishing-point view8-v2-
+convert "고속도로 위 소실점-2026/소실점9.jpg"                                highway-vanishing-point view9-v2-
+convert "고속도로 위 소실점-2026/소실점10.jpg"                               highway-vanishing-point view10-v2-
+convert "고속도로 위 소실점-2026/소실점11.jpg"                               highway-vanishing-point view11-v2-
 
-convert "로드킬-2026/IMG_6308.jpg"                                       imprinted-in-negative
-convert "로드킬-2026/IMG_6309.jpg"                                       imprinted-in-negative view2-
-convert "로드킬-2026/IMG_6310.jpg"                                       imprinted-in-negative view3-
-
-# the artist's second set (2026-11-28) replaced the first four, which are in
-# ../proposal/arts/_old-2026-11. Its first and third were re-shot, the
-# background redone (2026-11-29; the two they replaced are in
-# _old-2026-11-29), so those two carry v3-, the other two still v2-. The
-# re-shot arch is view2-v3-, not view3-: it hung second for one commit, and a
-# name that has gone out stays with its photo
+# the arch alone hangs third but is view2-, not view3-: it hung second for one
+# commit, and a name that has gone out stays with its photo
 convert "좁은 문-2026/좁은문1.jpg"                                          the-narrow-gate v3-
 convert "좁은 문-2026/좁은문2.jpg"                                          the-narrow-gate view2-v2-
-convert "좁은 문-2026/좁은문3.jpg"                                          the-narrow-gate view2-v3-
+convert "좁은 문-2026/좁은문3.jpg"                                          the-narrow-gate view2-v4-
 convert "좁은 문-2026/좁은문4.jpg"                                          the-narrow-gate view4-v2-
 
 convert "폐허풍경(beyond the predetermined)/완성본 전경 복사본.jpg"                beyond-the-predetermined v2-
