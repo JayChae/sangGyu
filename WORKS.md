@@ -13,7 +13,9 @@ and nowhere else, so this file is the only place the order is kept.
 Titles, years, media and sizes are the artist's captions on Instagram
 (@s_an9_9_artworksofarts), checked against the photo folders the artist sent
 in August 2026 (`../proposal/arts/<Korean folder name>/`). The Korean titles are
-the artist's folder names. Work pages carry only title, year, medium and size —
+the artist's folder names — except 두 세계의 연못, whose folder says 두 세개의:
+the artist writes 두 세계의 in the notes of 2026-11-08 and in the chat of
+2026-11-27, and the English title agrees (the owner, 2026-12-23). Work pages carry only title, year, medium and size —
 no descriptions, by the artist's request.
 
 The five works sent on 2026-11-13 are not on Instagram (its newest twelve
@@ -24,7 +26,7 @@ title from the sheet. Their English titles are **drafts** — 음각된's is the
 artist's own phrase for it in the Roadkill note of 2026-11-08 ("life imprinted
 in negative" — a note since taken down), the other four plain
 translations — and wait for the artist (TODO.md). Their medium came later,
-in Korean, from the artist (2026-12-02) for three of them, and is written in
+in Korean, from the artist (2026-12-01) for three of them, and is written in
 English here as a plain translation. The other two
 (잔디 자르기, 새로운 수) still have none, so their pages leave it out (— below).
 The same message changed 폐허풍경's medium from Instagram's "plaster, metal
@@ -46,7 +48,7 @@ powder" to 산화철, 산화구리 (iron oxide, copper oxide).
 | collective-gaze | Collective Gaze | 응시 | 2025 | Glazed ceramic | 40 × 40 × 80 cm | 9 |
 | the-stranger | The Stranger | 이방인 | 2025 | Glazed ceramic | 30 × 20 cm | 4 |
 | arhats-little-beings | Arhats – Little Beings | 나한들 – 작은 존재들 | 2025 | Glazed ceramic | Dimensions variable | 5 |
-| the-pool-of-two-worlds | The Pool of Two Worlds | 두 세개의 연못 | 2025 | Plaster on wood panel | 30 × 30 × 50 cm | 6 (+4 KO) |
+| the-pool-of-two-worlds | The Pool of Two Worlds | 두 세계의 연못 | 2025 | Plaster on wood panel | 30 × 30 × 50 cm | 6 (+4 KO) |
 | a-hand | A Hand | 손 | 2025 | Ceramic | 25 × 9 × 4 cm | 3 |
 | a-new-number | A New Number | 새로운 수 | 2024 | — | Dimensions variable | 16 pages |
 | brave-new-world | Brave New World | 멋진 신세계 | 2023 | Plastic resin, acrylic | Dimensions variable | 8 |
@@ -90,21 +92,21 @@ Notes:
   folder is "로드킬-2026" — the theme's name; the work's title is the sheet's
   (the owner, 2026-11-13). `the-narrow-gate` is two pieces, the arch
   (50 × 15 × 200 cm) and the cube (70 × 70 × 70 cm). The page
-  hangs the artist's second set of four (2026-11-28), of which they re-shot the
+  hangs the artist's second set of four (2026-11-27), of which they re-shot the
   hero (2026-11-29) and the arch alone (2026-11-29, and again 2026-12-02). The
   photos replaced are in `_old-2026-11/`, `_old-2026-11-29/` and
   `_old-2026-12-14/`.
 - `highway-vanishing-point` is three reliefs — black, white, brown. The three
   together lead and each hangs alone under them, in the artist's order: white
   ×3, brown ×3, black ×4. The set is the re-shoot of 2026-11-29, seven of the
-  singles re-graded (the green-grey cast taken out) and the hero re-shot on
-  2026-12-02. The photos replaced are in `_old-2026-11-29/`,
+  singles re-graded (the green-grey cast taken out, 2026-12-01) and the hero
+  re-shot (2026-12-02). The photos replaced are in `_old-2026-11-29/`,
   `_old-2026-12-02/` and `_old-2026-12-14/`.
 - `the-stranger` leads with the artist's picture of the three reliefs
-  together on black (2026-11-28), `v3-`; the photo that led before (`v2-`)
+  together on black (2026-11-27), `v3-`; the photo that led before (`v2-`)
   hangs first under it, then the other two.
 - `the-pool-of-two-worlds` leads with the concept diagram (the artist,
-  2026-11-28): `view6-` on the English page, the plaster model (the old hero)
+  2026-11-27): `view6-` on the English page, the plaster model (the old hero)
   under the tombstone. The Korean page hangs the same pictures lettered in
   Korean, which the artist sent that day: `ko-view6-`, `ko-view3-`,
   `ko-view4-`, and `ko-view5-` (the renders, no words, without the black
@@ -116,7 +118,7 @@ Notes:
 - `a-new-number` is a PDF, not a photo: sixteen A4 pages of one number,
   "0.111…". Its page hangs all sixteen in order, one under the other, each as
   large as the first (the artist, 2026-12-07; three to a row before that);
-  the PDF itself is no longer served (the artist, 2026-11-28). The pages are drawn lossless from the vector (a few KB each),
+  the PDF itself is no longer served (the artist, 2026-11-27). The pages are drawn lossless from the vector (a few KB each),
   so the first page, which went out lossy, is now `v2-`. Pages 2–15 are the
   same sheet, so one file (`page2-`) hangs fourteen times; page 16
   (`page16-`) is where the ones stop.
@@ -124,7 +126,7 @@ Notes:
   section of the exhibition page. The Korean CV the artist sent on 2026-11-27
   is `/cv/ko`, as sent (one misspelling corrected: 앤트워트 → 앤트워프), with
   the ORIGIN SEOUL 2026 line first as on the English page; its awards are
-  the wording the artist sent on 2026-11-28. The exhibition
+  the wording the artist sent on 2026-11-27. The exhibition
   page's CV stays English in both languages: that page is the record of an
   exhibition that is over.
 
@@ -211,7 +213,7 @@ that is the artist's to fill (TODO.md), not ours.
 | oxidized-figures-2 | | | ● | | | ● |
 
 "산화연작#, 2026" on the sheet is one row for the five *Open Lack – Oxidized
-Figures*; "고속도로 소실점" is `highway-vanishing-point` (고속도로 위 소실점 — the
+Figures* (four of them are 2025 on the site — TODO.md); "고속도로 소실점" is `highway-vanishing-point` (고속도로 위 소실점 — the
 artist's folder and message).
 
 ## Notes
