@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_discord_discord__reply",
+      "mcp__plugin_discord_discord__react",
+      "mcp__plugin_discord_discord__edit_message",
+      "mcp__plugin_discord_discord__fetch_messages",
+      "mcp__plugin_discord_discord__download_attachment"
+    ],
+    "ask": [
+      "Edit(/discord/access.json)"
+    ],
+    "deny": [
+      "Read(/discord/.env)",
+      "Read(~/projects/sangGyu/discord/.env)",
+      "Edit(/discord/.env)",
+      "Edit(~/projects/sangGyu/discord/.env)",
+      "Bash(git clean *)"
+    ]
+  }
+}
