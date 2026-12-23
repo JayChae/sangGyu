@@ -24,9 +24,8 @@ title from the sheet. Their English titles are **drafts** — 음각된's is the
 artist's own phrase for it in the Roadkill note of 2026-11-08 ("life imprinted
 in negative" — a note since taken down), the other four plain
 translations — and wait for the artist (TODO.md). Their medium came later,
-in Korean, from the artist (2026-12-02) for three of them — 음각된 모피, 깃털;
-고속도로 위 소실점 산화철, 흑연, 석고; 좁은 문 산화철, 산화구리 — and is
-written in English here as a plain translation. The other two
+in Korean, from the artist (2026-12-02) for three of them, and is written in
+English here as a plain translation. The other two
 (잔디 자르기, 새로운 수) still have none, so their pages leave it out (— below).
 The same message changed 폐허풍경's medium from Instagram's "plaster, metal
 powder" to 산화철, 산화구리 (iron oxide, copper oxide).
@@ -63,8 +62,8 @@ Notes:
 - **음각된 (Imprinted in Negative, 2026) is off the site for now** — the artist,
   2026-12-02: "일단 작품 삭제해주라, 나중에 올릴라고". Fur, feathers, dimensions
   variable, three photos (`../proposal/arts/로드킬-2026/`); its row stood between
-  고속도로 위 소실점 and 좁은 문. Its pages and images are in the git history
-  (before 2026-12-23).
+  고속도로 위 소실점 and 좁은 문. Its pages, images and `build-images.sh` lines
+  are in git at `0cc584f`.
 - Every photo the artist sent is on the site: the hero plus `view2-`,
   `view3-`… in `public/img/<slug>/`, in the order of the artist's folder
   (the "photos" column). `scripts/build-images.sh` says which source photo
@@ -90,32 +89,17 @@ Notes:
   (`../proposal/arts/고속도로 위 소실점-2026/` …), kept as sent. 음각된's
   folder is "로드킬-2026" — the theme's name; the work's title is the sheet's
   (the owner, 2026-11-13). `the-narrow-gate` is two pieces, the arch
-  (50 × 15 × 200 cm) and the cube (70 × 70 × 70 cm). On 2026-11-28 the
-  artist sent four new photos in place of the first four (kept in
-  `../proposal/arts/_old-2026-11/`), so all four files carried v2-. On
-  2026-11-29 they re-shot two of them, the background redone — the first
-  (the hero, as before) and the third (the arch alone); the two they replaced
-  are in `_old-2026-11-29/`. The page still hangs four: `v3-`, `view2-v2-`,
-  `view2-v3-`, `view4-v2-`. The re-shot arch hangs third under a `view2-`
-  name because it went out second for one commit, when the two were read as
-  the whole set; a name says what a file is, not where it hangs. The artist
-  re-shot the arch once more (sent 2026-12-02, asked for again 2026-12-14), so
-  it is `view2-v4-`; the one before is in `_old-2026-12-14/`.
-- `highway-vanishing-point` is three reliefs — black, white, brown. The
-  artist's re-shoot of 2026-11-29, eleven photos in place of the first two
-  (in `_old-2026-11-29/`), leads with the three together and hangs each
-  alone under it, in the artist's order: white ×3, brown ×3, black ×4. The
-  two names that had gone out carry v2- (`v2-`, `view2-v2-`); `view3-` to
-  `view11-` are new. On 2026-12-02 the artist sent the set again with seven
-  of the singles re-graded — the same shots at the same pixel size, the
-  green-grey cast taken out (the first grade is in `_old-2026-12-02/`).
-  The hero and the three that came back byte for byte the same (one white,
-  two brown) keep their names; the seven carry one version more
-  (`view2-v3-`, `view3-v2-`, `view6-v2-`, `view8-v2-` to `view11-v2-`).
-  The three together were re-shot once more (sent 2026-12-02 as
-  "4대3비율", asked for again 2026-12-14): `v3-`, the one before in
-  `_old-2026-12-14/`. Each hero was a little wider than the last, so the
-  `sizes` of the pinned cards beside it were measured again.
+  (50 × 15 × 200 cm) and the cube (70 × 70 × 70 cm). The page
+  hangs the artist's second set of four (2026-11-28), of which they re-shot the
+  hero (2026-11-29) and the arch alone (2026-11-29, and again 2026-12-02). The
+  photos replaced are in `_old-2026-11/`, `_old-2026-11-29/` and
+  `_old-2026-12-14/`.
+- `highway-vanishing-point` is three reliefs — black, white, brown. The three
+  together lead and each hangs alone under them, in the artist's order: white
+  ×3, brown ×3, black ×4. The set is the re-shoot of 2026-11-29, seven of the
+  singles re-graded (the green-grey cast taken out) and the hero re-shot on
+  2026-12-02. The photos replaced are in `_old-2026-11-29/`,
+  `_old-2026-12-02/` and `_old-2026-12-14/`.
 - `the-stranger` leads with the artist's picture of the three reliefs
   together on black (2026-11-28), `v3-`; the photo that led before (`v2-`)
   hangs first under it, then the other two.
@@ -183,35 +167,32 @@ there and nowhere else on the list; the rest follow in the order above.
 The artist's themes, sent on 2026-12-14 (*웹 사이트 희망 수정 방안*: a new sheet
 *작품들의 연결성* and every note rewritten). They replace the seven of
 2026-11-27 and every tag before them ("기존 작품들 테그들은 삭제하기, 위 연결로
-새로운 테그 만들기"): 잔여적 감각 and 부정성 are gone, 음각 is now 음공간. (A draft
-of 2026-12-07 with 잔여적 감각, 부정성 and 다공성 at the top was overtaken by this
-one and never went up.)
+새로운 테그 만들기"): 잔여적 감각 and 부정성 are gone, 음각 is now 음공간.
 
 One statement, 밀려난 것에 대한 재조명, stands over five themes, in the order of
 the artist's list. The table is that tree read top to bottom (the "under"
 column). Each theme is three things, all in this order:
 
-- a branch of the tree on `/notes/`, named as its "tag", linking to
-- the theme's own page (`/notes/<theme>/`): the artist's note under the
-  "note" heading, and under the text the works the sheet marks with the
-  theme, as the list's cards, newest first as in the works table — the pins
-  are the list's alone ("각 항목 밑에 작품 네모 사진 있어서 클릭하면 작품으로
+- a branch of the tree on `/notes/`, linking to
+- the theme's own page (`/notes/<theme>/`): the artist's note under its name,
+  and under the text the works the sheet marks with the theme, as the list's
+  cards, newest first as in the works table — the pins are the list's alone ("각 항목 밑에 작품 네모 사진 있어서 클릭하면 작품으로
   이동", 2026-11-27);
-- a tag on each work page it marks, under the tombstone, named as in the
-  "tag" columns, linking to the note's page.
+- a tag on each work page it marks, under the tombstone, linking to the
+  note's page.
 
 `check-links.py` holds the tree, the tags and each note's works to the two
 tables below. The names are the artist's headings; *Negative Space* and
 *Ruins and Debris* are capitalised here like their *Vanishing Point*.
 
-| theme | under | tag (EN) | tag (KO) | note (EN) | note (KO) |
-|---|---|---|---|---|---|
-| pushed-aside | | Reconsidering What Has Been Pushed Aside | 밀려난 것에 대한 재조명 | Reconsidering What Has Been Pushed Aside | 밀려난 것에 대한 재조명 |
-| vanishing-point | pushed-aside | Vanishing Point | 소실점 | Vanishing Point | 소실점 |
-| oxidation | pushed-aside | Oxidation | 산화 | Oxidation | 산화 |
-| negative-space | pushed-aside | Negative Space | 음공간 | Negative Space | 음공간 |
-| trace | pushed-aside | Trace | 흔적 | Trace | 흔적 |
-| ruins-and-debris | pushed-aside | Ruins and Debris | 폐허와 잔해 | Ruins and Debris | 폐허와 잔해 |
+| theme | under | name (EN) | name (KO) |
+|---|---|---|---|
+| pushed-aside | | Reconsidering What Has Been Pushed Aside | 밀려난 것에 대한 재조명 |
+| vanishing-point | pushed-aside | Vanishing Point | 소실점 |
+| oxidation | pushed-aside | Oxidation | 산화 |
+| negative-space | pushed-aside | Negative Space | 음공간 |
+| trace | pushed-aside | Trace | 흔적 |
+| ruins-and-debris | pushed-aside | Ruins and Debris | 폐허와 잔해 |
 
 The marks are the sheet's (V there, ● here). It names four rows and no more,
 so every other work carries no tag. It has no column for the statement, and

@@ -79,8 +79,8 @@ side under it.
   short serif caption where one says something (detail, installation view,
   side) and none otherwise. Both languages hang the same pictures, except
   where the artist lettered one in Korean for the Korean page (The Pool of
-  Two Worlds). A document work hangs its pages instead (A New Number: the
-  first as the hero, the rest under it at the same size).
+  Two Worlds). A document work hangs its pages the same way (A New
+  Number).
 - Spacing rhythm: multiples of ~6px (6 / 12 / 18 / 26 / 40). Eyeball it; do not
   invent a spacing framework.
 
