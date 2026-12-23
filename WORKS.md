@@ -25,15 +25,15 @@ The five works sent on 2026-11-13 are not on Instagram (its newest twelve
 posts, April–June 2026, are other works, and older posts no longer show
 without logging in), so for them the sources are the artist's own: the year in
 their folder name, the size in the artist's message of that day, the Korean
-title from the sheet. Their English titles are **drafts** — 음각된's is the
-artist's own phrase for it in the Roadkill note of 2026-11-08 ("life imprinted
-in negative" — a note since taken down), the other four plain
-translations — and wait for the artist (TODO.md). Their medium came later,
-in Korean, from the artist (2026-12-01) for three of them, and is written in
-English here as a plain translation.
-The same message changed 폐허풍경's medium from Instagram's "plaster, metal
-powder" to 산화철, 산화구리 (iron oxide, copper oxide). The other two (잔디
-자르기, 새로운 수) are 믹스미디어, the artist's spelling (2026-12-23).
+title from the sheet. The medium came later, in Korean: on 2026-12-01 for
+고속도로 위 소실점, 좁은 문 and 음각된, on 2026-12-23 for 잔디 자르기 and
+새로운 수 (믹스미디어, the artist's spelling). The message of 2026-12-01 also
+changed 폐허풍경's from Instagram's "plaster, metal powder" to 산화철,
+산화구리. The English is our plain translation. The artist confirmed the titles
+of the four works on the site and the wording of the iron oxide materials
+(2026-12-23). 음각된's title and medium (fur, feathers) are still **drafts**
+(TODO.md); the title is the artist's own phrase in the Roadkill note of
+2026-11-08 ("life imprinted in negative" — a note since taken down).
 
 | slug | title (EN) | title (KO) | year | medium | size | photos |
 |---|---|---|---|---|---|---|
