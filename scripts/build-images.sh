@@ -1,5 +1,5 @@
 #!/bin/bash
-# Convert the artist's source photos (../proposal/arts, one folder per work,
+# Convert the artist's source photos (arts, one folder per work,
 # named by the artist) to responsive WebP into public/img/.
 # One folder per artwork: public/img/<slug>/{480,640,960,1200,1600}.webp
 # (extra views get a prefix, e.g. the-stranger/view2-480.webp).
@@ -26,7 +26,7 @@
 # the new file a version prefix and update the srcset. Overwriting in place
 # strands returning visitors. The works below whose hero is a different photo
 # (or a different crop) from the 2026-07 set carry "v2-" for exactly that
-# reason; that first set is kept in ../proposal/arts/_old-2026-07.
+# reason; that first set is kept in arts/_old-2026-07.
 #
 # Every photo the artist sent is used (unless they sent another in its
 # place), in the order of the artist's folder unless they said otherwise.
@@ -37,7 +37,7 @@
 set -e
 cd "$(dirname "$0")/.."
 
-SRC="../proposal/arts"
+SRC="arts"
 OUT="public/img"
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT

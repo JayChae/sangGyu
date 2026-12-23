@@ -11,7 +11,7 @@ output directory — files are served exactly as committed.
 ```
 ./serve.sh [port]                 # local preview → http://localhost:8000
 python3 scripts/check-links.py    # the test suite (exit 1 on failure)
-scripts/build-images.sh           # source photos (../proposal/arts/<work>/) → WebP in public/img/ (needs cwebp + jpegtran: brew install webp; pdftoppm for a PDF work: brew install poppler)
+scripts/build-images.sh           # source photos (arts/<work>/) → WebP in public/img/ (needs cwebp + jpegtran: brew install webp; pdftoppm for a PDF work: brew install poppler)
 scripts/build-icons.sh            # the app icon → public/icon-{192,512}.png (needs Chrome)
 python3 scripts/build-qr.py [--mm N] [--clear] [/path ...]   # print-ready QR for any page → print/qr-<path>.{svg,png} (default: the exhibition page, 50 mm square, black; --clear = no white behind the PNG)
 ```
@@ -163,10 +163,11 @@ print/                           not served — QR codes for print (scripts/buil
   `TODO.md` for the artist.
   Open items waiting on the owner live in `TODO.md` (kept in Korean,
   deliberately).
-- Source photos live outside the repo in `../proposal/arts`, one folder per
+- Source photos live in `arts/`, git-ignored (the repo is public), one folder per
   work named by the artist in Korean; the CV PDF, the thesis PDF and the sheet
   *작품들의 연결성* are there too. `_old-2026-07/` holds the first photo set.
-  (It used to be `../sangyu/arts`; that folder is gone.)
+  `discord/` is git-ignored too: the bot's token, the artist's requests and
+  files. Neither is backed up by git — never run `git clean` here.
 
 ## Gotchas
 

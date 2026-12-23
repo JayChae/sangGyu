@@ -12,7 +12,7 @@ and nowhere else, so this file is the only place the order is kept.
 
 Titles, years, media and sizes are the artist's captions on Instagram
 (@s_an9_9_artworksofarts), checked against the photo folders the artist sent
-in August 2026 (`../proposal/arts/<Korean folder name>/`). The Korean titles are
+in August 2026 (`arts/<Korean folder name>/`). The Korean titles are
 the artist's folder names — except 두 세계의 연못, whose folder says 두 세개의:
 the artist writes 두 세계의 in the notes of 2026-11-08 and in the chat of
 2026-11-27, and the English title agrees (the owner, 2026-12-23). Work pages carry only title, year, medium and size —
@@ -63,7 +63,7 @@ Notes:
 
 - **음각된 (Imprinted in Negative, 2026) is off the site for now** — the artist,
   2026-12-02: "일단 작품 삭제해주라, 나중에 올릴라고". Fur, feathers, dimensions
-  variable, three photos (`../proposal/arts/로드킬-2026/`); its row stood between
+  variable, three photos (`arts/로드킬-2026/`); its row stood between
   고속도로 위 소실점 and 좁은 문. Its pages, images and `build-images.sh` lines
   are in git at `0cc584f`.
 - Every photo the artist sent is on the site: the hero plus `view2-`,
@@ -88,7 +88,7 @@ Notes:
   ceramic.
 - `oxidized-figures-2`'s photos are 1546/1506 px wide, so it has no 1600 tier.
 - The 2026-11-13 works came as folders named "<title>-<year>"
-  (`../proposal/arts/고속도로 위 소실점-2026/` …), kept as sent. 음각된's
+  (`arts/고속도로 위 소실점-2026/` …), kept as sent. 음각된's
   folder is "로드킬-2026" — the theme's name; the work's title is the sheet's
   (the owner, 2026-11-13). `the-narrow-gate` is two pieces, the arch
   (50 × 15 × 200 cm) and the cube (70 × 70 × 70 cm). The page
@@ -122,7 +122,7 @@ Notes:
   so the first page, which went out lossy, is now `v2-`. Pages 2–15 are the
   same sheet, so one file (`page2-`) hangs fourteen times; page 16
   (`page16-`) is where the ones stop.
-- The artist's CV (`../proposal/arts/작가약력.pdf`) is `public/cv/` and the CV
+- The artist's CV (`arts/작가약력.pdf`) is `public/cv/` and the CV
   section of the exhibition page. The Korean CV the artist sent on 2026-11-27
   is `/cv/ko`, as sent (one misspelling corrected: 앤트워트 → 앤트워프), with
   the ORIGIN SEOUL 2026 line first as on the English page; its awards are
