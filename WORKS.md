@@ -232,6 +232,7 @@ year, medium and size, with its themes as links to these notes.
 
 The text is the artist's, as sent on 2026-12-14 (a blank line in it is a new
 paragraph, a bare line break stays one), checked against the PDF character
-for character. Nothing in it is corrected; what reads like a slip is in
-TODO.md for the artist. The notes it replaced are in the git history (before
+for character. One word is added, with the artist's yes
+(2026-12-23): "익숙한 방식에 반항이다" → "익숙한 방식에 대한 반항이다". What else
+reads like a slip is in TODO.md for the artist. The notes it replaced are in the git history (before
 2026-12-23).
