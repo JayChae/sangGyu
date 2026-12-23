@@ -72,16 +72,15 @@ side under it.
   per card, measured) need a new look.
 - Detail pages: image first, full column width (max 880px), then a
   `border-top` rule, title, serif tombstone — and nothing else in words: a
-  work page is title, year, medium, size, then its themes as a second
+  work page is title, year, medium, size, then its themes, if any, as a second
   tombstone line, each a link to the page of the artist's note on it (the
-  artist asked for the tags, 2026-11-08, and redrew them 2026-11-27). Every other photo of the work hangs
+  artist asked for the tags, 2026-11-08, and redrew them 2026-11-27 and 2026-12-14). Every other photo of the work hangs
   below the tombstone as a `.work-view` plate, in the artist's order, with a
   short serif caption where one says something (detail, installation view,
   side) and none otherwise. Both languages hang the same pictures, except
   where the artist lettered one in Korean for the Korean page (The Pool of
   Two Worlds). A document work hangs its pages instead (A New Number: the
-  first as the hero, the rest in a three-up grid in the page's own
-  `<style>`).
+  first as the hero, the rest under it at the same size).
 - Spacing rhythm: multiples of ~6px (6 / 12 / 18 / 26 / 40). Eyeball it; do not
   invent a spacing framework.
 

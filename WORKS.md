@@ -34,7 +34,6 @@ powder" to 산화철, 산화구리 (iron oxide, copper oxide).
 | slug | title (EN) | title (KO) | year | medium | size | photos |
 |---|---|---|---|---|---|---|
 | highway-vanishing-point | Highway Vanishing Point | 고속도로 위 소실점 | 2026 | Iron oxide, graphite, plaster | 60 × 4 × 30 cm | 11 |
-| imprinted-in-negative | Imprinted in Negative | 음각된 | 2026 | Fur, feathers | Dimensions variable | 3 |
 | the-narrow-gate | The Narrow Gate | 좁은 문 | 2026 | Iron oxide, copper oxide | 50 × 15 × 200 cm, 70 × 70 × 70 cm | 4 |
 | beyond-the-predetermined | Beyond the Predetermined | 폐허풍경 | 2026 | Iron oxide, copper oxide | 200 × 200 × 200 cm | 10 |
 | oxidized-figures-10 | Open Lack – Oxidized Figures #10 | 산화형상 #10 | 2026 | Plaster, metal powder | 17 × 15 × 77 cm | 6 |
@@ -61,6 +60,11 @@ powder" to 산화철, 산화구리 (iron oxide, copper oxide).
 
 Notes:
 
+- **음각된 (Imprinted in Negative, 2026) is off the site for now** — the artist,
+  2026-12-02: "일단 작품 삭제해주라, 나중에 올릴라고". Fur, feathers, dimensions
+  variable, three photos (`../proposal/arts/로드킬-2026/`); its row stood between
+  고속도로 위 소실점 and 좁은 문. Its pages and images are in the git history
+  (before 2026-12-23).
 - Every photo the artist sent is on the site: the hero plus `view2-`,
   `view3-`… in `public/img/<slug>/`, in the order of the artist's folder
   (the "photos" column). `scripts/build-images.sh` says which source photo
@@ -94,7 +98,9 @@ Notes:
   are in `_old-2026-11-29/`. The page still hangs four: `v3-`, `view2-v2-`,
   `view2-v3-`, `view4-v2-`. The re-shot arch hangs third under a `view2-`
   name because it went out second for one commit, when the two were read as
-  the whole set; a name says what a file is, not where it hangs.
+  the whole set; a name says what a file is, not where it hangs. The artist
+  re-shot the arch once more (sent 2026-12-02, asked for again 2026-12-14), so
+  it is `view2-v4-`; the one before is in `_old-2026-12-14/`.
 - `highway-vanishing-point` is three reliefs — black, white, brown. The
   artist's re-shoot of 2026-11-29, eleven photos in place of the first two
   (in `_old-2026-11-29/`), leads with the three together and hangs each
@@ -106,8 +112,10 @@ Notes:
   The hero and the three that came back byte for byte the same (one white,
   two brown) keep their names; the seven carry one version more
   (`view2-v3-`, `view3-v2-`, `view6-v2-`, `view8-v2-` to `view11-v2-`).
-  The hero is wider than the one it replaced, so the pinned rows' `--row`
-  and the `sizes` of the cards beside it were measured again.
+  The three together were re-shot once more (sent 2026-12-02 as
+  "4대3비율", asked for again 2026-12-14): `v3-`, the one before in
+  `_old-2026-12-14/`. Each hero was a little wider than the last, so the
+  `sizes` of the pinned cards beside it were measured again.
 - `the-stranger` leads with the artist's picture of the three reliefs
   together on black (2026-11-28), `v3-`; the photo that led before (`v2-`)
   hangs first under it, then the other two.
@@ -122,9 +130,9 @@ Notes:
   (`view2-v2-`, `view3-v2-`) carry v2-, since the first names had already
   gone out under the year-long cache.
 - `a-new-number` is a PDF, not a photo: sixteen A4 pages of one number,
-  "0.111…". Its page hangs the first page as the image, then every page in
-  order, three to a row; the PDF itself is no longer served (the artist,
-  2026-11-28). The pages are drawn lossless from the vector (a few KB each),
+  "0.111…". Its page hangs all sixteen in order, one under the other, each as
+  large as the first (the artist, 2026-12-07; three to a row before that);
+  the PDF itself is no longer served (the artist, 2026-11-28). The pages are drawn lossless from the vector (a few KB each),
   so the first page, which went out lossy, is now `v2-`. Pages 2–15 are the
   same sheet, so one file (`page2-`) hangs fourteen times; page 16
   (`page16-`) is where the ones stop.
@@ -172,92 +180,62 @@ there and nowhere else on the list; the rest follow in the order above.
 
 ## Themes
 
-The artist's seven themes, sent through the owner on 2026-11-27 (*웹 사이트
-희망 수정 방안*: the sheet *작품들의 연결성* redrawn, the notes rewritten, a
-hand-drawn map of how the themes hang together). They replace the five of
-2026-11-22 and every tag before them ("기존 작품들 테그들은 삭제하기"):
-기본 기하적 형태와 유기적 형태 is gone, 부정성, 흔적 and 폐허와 잔해 are new.
+The artist's themes, sent on 2026-12-14 (*웹 사이트 희망 수정 방안*: a new sheet
+*작품들의 연결성* and every note rewritten). They replace the seven of
+2026-11-27 and every tag before them ("기존 작품들 테그들은 삭제하기, 위 연결로
+새로운 테그 만들기"): 잔여적 감각 and 부정성 are gone, 음각 is now 음공간. (A draft
+of 2026-12-07 with 잔여적 감각, 부정성 and 다공성 at the top was overtaken by this
+one and never went up.)
 
-The themes are a tree, as the artist drew it (the "under" column). The rows
-below are that tree read top to bottom in the hand-drawn order, which puts
-소실점 above 부정성 where the typed list beside it has them the other way
-round (the owner chose the drawing, 2026-11-27). Each theme is three things,
-all in this order:
+One statement, 밀려난 것에 대한 재조명, stands over five themes, in the order of
+the artist's list. The table is that tree read top to bottom (the "under"
+column). Each theme is three things, all in this order:
 
 - a branch of the tree on `/notes/`, named as its "tag", linking to
 - the theme's own page (`/notes/<theme>/`): the artist's note under the
   "note" heading, and under the text the works the sheet marks with the
   theme, as the list's cards, newest first as in the works table — the pins
   are the list's alone ("각 항목 밑에 작품 네모 사진 있어서 클릭하면 작품으로
-  이동");
+  이동", 2026-11-27);
 - a tag on each work page it marks, under the tombstone, named as in the
   "tag" columns, linking to the note's page.
 
 `check-links.py` holds the tree, the tags and each note's works to the two
-tables below. The names are the artist's headings; the one tag shorter than
-its note is 부정성 (the note is 부정성과 동일성), and its English, *Negativity*,
-is that shortening of *Negativity and Identity* (TODO.md).
+tables below. The names are the artist's headings; *Negative Space* and
+*Ruins and Debris* are capitalised here like their *Vanishing Point*.
 
 | theme | under | tag (EN) | tag (KO) | note (EN) | note (KO) |
 |---|---|---|---|---|---|
-| residual-sensation | | Residual Sensation | 잔여적 감각 | Residual Sensation | 잔여적 감각 |
-| vanishing-point | residual-sensation | Vanishing Point | 소실점 | Vanishing Point | 소실점 |
-| negativity | residual-sensation | Negativity | 부정성 | Negativity and Identity | 부정성과 동일성 |
-| trace | negativity | Trace | 흔적 | Trace | 흔적 |
-| intaglio | negativity | Intaglio | 음각 | Intaglio | 음각 |
-| oxidation | negativity | Oxidation | 산화 | Oxidation | 산화 |
-| ruins-and-remnants | negativity | Ruins and Remnants | 폐허와 잔해 | Ruins and Remnants | 폐허와 잔해 |
+| pushed-aside | | Reconsidering What Has Been Pushed Aside | 밀려난 것에 대한 재조명 | Reconsidering What Has Been Pushed Aside | 밀려난 것에 대한 재조명 |
+| vanishing-point | pushed-aside | Vanishing Point | 소실점 | Vanishing Point | 소실점 |
+| oxidation | pushed-aside | Oxidation | 산화 | Oxidation | 산화 |
+| negative-space | pushed-aside | Negative Space | 음공간 | Negative Space | 음공간 |
+| trace | pushed-aside | Trace | 흔적 | Trace | 흔적 |
+| ruins-and-debris | pushed-aside | Ruins and Debris | 폐허와 잔해 | Ruins and Debris | 폐허와 잔해 |
 
-The marks are the sheet's of 2026-11-27 (● only), its columns put in the
-order above. It marks no work with 흔적 or 음각 — not even 음각된 — so those
-two notes stand alone; that is the artist's to fill (TODO.md), not ours.
-Three rows are not the sheet's: `a-hand`, `skull` and `abstract-body-3`,
-which it leaves out, are marked 잔여적 감각 at the owner's word (2026-11-29).
+The marks are the sheet's (V there, ● here). It names four rows and no more,
+so every other work carries no tag. It has no column for the statement, and
+marks nothing with 음공간 or 흔적, so those three notes are their text alone;
+that is the artist's to fill (TODO.md), not ours.
 
-| work | residual-sensation | vanishing-point | negativity | trace | intaglio | oxidation | ruins-and-remnants |
-|---|---|---|---|---|---|---|---|
-| highway-vanishing-point | ● | ● | | | | ● | |
-| imprinted-in-negative | ● | | ● | | | | ● |
-| the-narrow-gate | ● | ● | ● | | | ● | ● |
-| beyond-the-predetermined | ● | | ● | | | ● | ● |
-| oxidized-figures-10 | ● | | ● | | | ● | ● |
-| oxidized-figures-6 | ● | | ● | | | ● | ● |
-| oxidized-figures-5 | ● | | ● | | | ● | ● |
-| oxidized-figures-3 | ● | | ● | | | ● | ● |
-| oxidized-figures-2 | ● | | ● | | | ● | ● |
-| self-portrait | ● | | | | | | |
-| mowing-the-lawn | ● | | ● | | | | |
-| a-face | ● | | | | | | |
-| collective-gaze | ● | | | | | | |
-| the-stranger | ● | | | | | | |
-| arhats-little-beings | ● | | | | | | |
-| the-pool-of-two-worlds | ● | | | | | | |
-| a-hand | ● | | | | | | |
-| a-new-number | ● | | | | | | |
-| brave-new-world | ● | | | | | | |
-| ecology | ● | | ● | | | | |
-| combustion | ● | | ● | | | | |
-| untitled | ● | | | | | | |
-| skull | ● | | | | | | |
-| a-cushion | ● | | | | | | |
-| abstract-body-3 | ● | | | | | | |
+| work | pushed-aside | vanishing-point | oxidation | negative-space | trace | ruins-and-debris |
+|---|---|---|---|---|---|---|
+| highway-vanishing-point | | ● | | | | |
+| the-narrow-gate | | ● | ● | | | |
+| beyond-the-predetermined | | | ● | | | ● |
+| oxidized-figures-10 | | | ● | | | ● |
+| oxidized-figures-6 | | | ● | | | ● |
+| oxidized-figures-5 | | | ● | | | ● |
+| oxidized-figures-3 | | | ● | | | ● |
+| oxidized-figures-2 | | | ● | | | ● |
 
-How the sheet's rows map onto the site:
-
-- "산화연작#, 2026" is one row for the five *Open Lack – Oxidized Figures*.
-- The sheet names some works differently from the site: 집단응시 is
-  `collective-gaze` (응시), 작은 존재–나한들 is `arhats-little-beings`,
-  고속도로 소실점 is `highway-vanishing-point` (고속도로 위 소실점 — the
-  artist's folder and message). It has The Stranger as "이방인, 2023" again
-  — see TODO.md.
-- Three works on the site are not on the sheet: `a-hand`, `skull`,
-  `abstract-body-3`. All three are marked 잔여적 감각 all the same (see
-  above), so every work on the site carries it. Cock and Imagine 재구성, on the sheet of
-  2026-11-08 but never sent, are not on this one either (TODO.md).
+"산화연작#, 2026" on the sheet is one row for the five *Open Lack – Oxidized
+Figures*; "고속도로 소실점" is `highway-vanishing-point` (고속도로 위 소실점 — the
+artist's folder and message).
 
 ## Notes
 
-`/notes/` is the artist's own writing: the seven notes as the tree above, each
+`/notes/` is the artist's own writing: the statement and its five themes as the tree above, each
 branch its own page — in English on the English pages and in Korean on the
 Korean ones, the artist wrote both — and the title of their thesis last, with
 the thesis itself as a PDF under it
@@ -271,8 +249,8 @@ sheet marks with its theme (see "Themes"). It is the one place on the site
 with the artist's words about the work; a work page still says only title,
 year, medium and size, with its themes as links to these notes.
 
-The text is the artist's, as sent on 2026-11-27 (a blank line in it is a new
-paragraph). Only plain misspellings are corrected — two missing or doubled
-word spaces in the Korean, 흔적: "왔다간" → "왔다 간", "제시하지않고" →
-"제시하지 않고" — and anything less certain stays as written and goes to
-TODO.md. The notes they replaced are in the git history (before 2026-11-27).
+The text is the artist's, as sent on 2026-12-14 (a blank line in it is a new
+paragraph, a bare line break stays one), checked against the PDF character
+for character. Nothing in it is corrected; what reads like a slip is in
+TODO.md for the artist. The notes it replaced are in the git history (before
+2026-12-23).
