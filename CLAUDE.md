@@ -142,6 +142,7 @@ public/                          ← Cloudflare Pages output directory
   _headers                       Cache-Control rules
   _redirects                     old notes' URLs → the notes that replaced them
 scripts/                         pages.py (URL model) · build-images.sh · build-icons.sh · build-qr.py · serve.py · check-links.py
+plans/                           not served — plans for work outside the site, one folder each (rusting-plate: 녹스는 철판, in Korean)
 print/                           not served — QR codes for print (scripts/build-qr.py; SVG for print, PNG at 600 dpi, both 50 mm; -clear.png has no background)
 ```
 
